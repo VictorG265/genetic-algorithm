@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" modified="2026-12-23T12:00:00.000Z" agent="Python" version="24.0.0">
+  <diagram id="diagram-1" name="Рисунок 2.1 - Диаграмма Use Case">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="980" pageHeight="560" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" value="ИС «Оптимизатор маршрута доставки (TSPTW)»" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#2C4D75;strokeWidth=1.5;verticalAlign=top;spacingTop=10;fontStyle=1;fontSize=13;fontColor=#102A43;" vertex="1" parent="1"><mxGeometry x="280" y="30" width="640" height="490" as="geometry" /></mxCell>
+        <mxCell id="3" value="Пользователь" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#DCE8F5;strokeColor=#2C4D75;fontStyle=1;fontSize=12;" vertex="1" parent="1"><mxGeometry x="80" y="220" width="60" height="110" as="geometry" /></mxCell>
+        <mxCell id="4" value="Выбор встроенного сценария&lt;br&gt;(10 / 12 / 15 точек)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#DCE8F5;strokeColor=#2C4D75;fontSize=11;fontColor=#102A43;" vertex="1" parent="1"><mxGeometry x="370" y="85" width="470" height="68" as="geometry" /></mxCell>
+        <mxCell id="5" value="" style="endArrow=none;html=1;strokeColor=#2C4D75;strokeWidth=1.4;" edge="1" parent="1" source="3" target="4"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+        <mxCell id="6" value="Генерация случайного сценария&lt;br&gt;и загрузка / сохранение JSON" style="ellipse;whiteSpace=wrap;html=1;fillColor=#DCE8F5;strokeColor=#2C4D75;fontSize=11;fontColor=#102A43;" vertex="1" parent="1"><mxGeometry x="370" y="170" width="470" height="68" as="geometry" /></mxCell>
+        <mxCell id="7" value="" style="endArrow=none;html=1;strokeColor=#2C4D75;strokeWidth=1.4;" edge="1" parent="1" source="3" target="6"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+        <mxCell id="8" value="Настройка параметров ГА&lt;br&gt;(популяция, OX, инверсия, эвристика)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#DCE8F5;strokeColor=#2C4D75;fontSize=11;fontColor=#102A43;" vertex="1" parent="1"><mxGeometry x="370" y="255" width="470" height="68" as="geometry" /></mxCell>
+        <mxCell id="9" value="" style="endArrow=none;html=1;strokeColor=#2C4D75;strokeWidth=1.4;" edge="1" parent="1" source="3" target="8"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+        <mxCell id="10" value="Запуск оптимизации маршрута&lt;br&gt;(GUI и консольный режим CLI)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#DCE8F5;strokeColor=#2C4D75;fontSize=11;fontColor=#102A43;" vertex="1" parent="1"><mxGeometry x="370" y="340" width="470" height="68" as="geometry" /></mxCell>
+        <mxCell id="11" value="" style="endArrow=none;html=1;strokeColor=#2C4D75;strokeWidth=1.4;" edge="1" parent="1" source="3" target="10"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+        <mxCell id="12" value="Сравнение чистого ГА (0%)&lt;br&gt;и ГА с эвристической иниц. (25%)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#DCE8F5;strokeColor=#2C4D75;fontSize=11;fontColor=#102A43;" vertex="1" parent="1"><mxGeometry x="370" y="425" width="470" height="68" as="geometry" /></mxCell>
+        <mxCell id="13" value="" style="endArrow=none;html=1;strokeColor=#2C4D75;strokeWidth=1.4;" edge="1" parent="1" source="3" target="12"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
